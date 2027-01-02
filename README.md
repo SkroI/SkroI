@@ -4,19 +4,7 @@
   </a>
 </p>
 
-<p>
-  <a href="https://github.com/skroi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=skroi&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=skroi&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@skroi" height="32"></picture></a>
-  <a href="https://github.com/SkroI/boxeddisc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=skroi&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=boxeddisc&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=skroi&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=boxeddisc&amp;mode=light" alt="boxeddisc" height="32"></picture></a>
-  <a href="https://github.com/skroi?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=skroi&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=skroi&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
-</p>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=skroi&amp;skin=blueprint-cad&amp;n=1&amp;c=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=skroi&amp;skin=blueprint-cad&amp;n=1&amp;c=2&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
-</p>
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=skroi&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=skroi&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
 
 <p>
   <a href="https://github.com/skroi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=skroi&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=skroi&amp;skin=blueprint-cad&amp;mode=light" alt="skroi's contribution space shooter" width="100%"></picture></a>
