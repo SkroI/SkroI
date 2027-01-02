@@ -15,10 +15,6 @@
 </p>
 
 <p>
-  <a href="https://github.com/SkroI/boxeddisc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=skroi&amp;skin=blueprint-cad&amp;i=0&amp;r=boxeddisc&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=skroi&amp;skin=blueprint-cad&amp;i=0&amp;r=boxeddisc&amp;mode=light" alt="boxeddisc" width="49%"></picture></a>&nbsp;<a href="https://github.com/SkroI/arcabotdisc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=skroi&amp;skin=blueprint-cad&amp;i=1&amp;r=arcabotdisc&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=skroi&amp;skin=blueprint-cad&amp;i=1&amp;r=arcabotdisc&amp;mode=light" alt="arcabotdisc" width="49%"></picture></a>
-</p>
-
-<p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=skroi&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=skroi&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
 </p>
 
